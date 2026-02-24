@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mis Facturas - Sistema act_4</title>
+  <link rel="stylesheet" href="styles.css"> </head>
+<body>
+<div class="container dashboard-container">
+  <div style="display: flex; justify-content: space-between; align-items: center;">
+    <h2>Gestión de Facturas</h2>
+    <button onclick="logout()" style="width: auto; background: #64748b;">Cerrar Sesión</button>
+  </div>
+
+  <div id="form-section">
+    <h3 id="form-title">Nueva Factura</h3>
+    <form id="invoice-form">
+      <input type="text" id="rfc" placeholder="RFC del Cliente" required>
+      <input type="number" id="monto" placeholder="Monto total" required>
+      <input type="number" id="cantidad" placeholder="Cantidad de items" required>
+      <select id="tipo">
+        <option value="Producto">Producto</option>
+        <option value="Servicio">Servicio</option>
+      </select>
+      <textarea id="descripcion" placeholder="Breve descripción del producto o servicio" required></textarea>
+      <button type="submit">Guardar como Borrador</button>
+    </form>
+  </div>
+
+  <hr style="border: 1px solid #e2e8f0; margin: 30px 0;">
+
+  <h3>Listado de Facturas</h3>
+  <div style="overflow-x: auto;">
+    <table>
+      <thead>
+      <tr>
+        <th>RFC Cliente</th>
+        <th>Monto</th>
+        <th>Tipo</th>
+        <th>Descripción</th> <th>Estado</th>
+        <th>Acciones</th>
+      </tr>
+      </thead>
+      <tbody id="invoices-table-body">
+      </tbody>
+    </table>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
