@@ -3,15 +3,15 @@ let isLogin = true;
 let editMode = false;
 let editId = null;
 
-// --- Manejo de Autenticación ---
+
 const authForm = document.getElementById('auth-form');
 const toggleAuth = document.getElementById('toggle-auth');
 
 const textareaDescripcion = document.getElementById('descripcion');
 if (textareaDescripcion) {
     textareaDescripcion.addEventListener('input', function() {
-        this.style.height = 'auto'; // Resetea la altura
-        this.style.height = (this.scrollHeight) + 'px'; // Crece según el contenido
+        this.style.height = 'auto';
+        this.style.height = (this.scrollHeight) + 'px';
     });
 }
 
@@ -49,7 +49,6 @@ if (authForm) {
     });
 }
 
-// --- Manejo de Facturas (Dashboard) ---
 const invoiceForm = document.getElementById('invoice-form');
 const tableBody = document.getElementById('invoices-table-body');
 

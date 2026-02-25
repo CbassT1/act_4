@@ -3,7 +3,6 @@ const router = express.Router();
 const invoiceController = require('../controllers/invoiceController');
 const auth = require('../middlewares/authMiddleware');
 
-// Todas estas rutas requieren estar autenticado (usar el token)
 router.post('/', auth, invoiceController.crearFactura);
 router.get('/', auth, invoiceController.obtenerFacturas);
 router.put('/:id', auth, invoiceController.actualizarFactura);

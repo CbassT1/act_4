@@ -1,7 +1,7 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f0f4f8; /* Fondo principal gris claro/azulado */
-    color: #334155; /* Texto gris oscuro */
+    background-color: #f0f4f8;
+    color: #334155;
     margin: 0;
     display: flex;
     justify-content: center;
@@ -45,21 +45,21 @@ input, select, textarea {
 
 input:focus, select:focus, textarea:focus {
     outline: none;
-    border-color: #3b82f6; /* Borde azul al escribir */
+    border-color: #3b82f6;
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
 }
 
-/* Configuracion del recuadro de texto automatico */
+
 textarea {
-    resize: none; /* Quita las rayitas inferiores */
-    overflow: hidden; /* Evita que salga la barra de desplazamiento */
+    resize: none;
+    overflow: hidden;
     min-height: 45px;
 }
 
 button {
     width: 100%;
     padding: 12px;
-    background-color: #3b82f6; /* Azul principal */
+    background-color: #3b82f6;
     color: white;
     border: none;
     border-radius: 6px;
@@ -71,14 +71,14 @@ button {
 
 button:hover { background-color: #2563eb; }
 
-/* Botones de la tabla con paleta azul/gris */
-.btn-emit { background-color: #0ea5e9; } /* Azul claro */
+
+.btn-emit { background-color: #0ea5e9; }
 .btn-emit:hover { background-color: #0284c7; }
-.btn-edit { background-color: #64748b; color: white; } /* Gris azulado */
+.btn-edit { background-color: #64748b; color: white; }
 .btn-edit:hover { background-color: #475569; }
-.btn-delete { background-color: #ef4444; } /* Rojo (necesario para advertir eliminacion) */
+.btn-delete { background-color: #ef4444; }
 .btn-delete:hover { background-color: #dc2626; }
-.btn-cancel { background-color: #94a3b8; } /* Gris claro */
+.btn-cancel { background-color: #94a3b8; }
 .btn-cancel:hover { background-color: #64748b; }
 
 table {
